@@ -1,0 +1,11 @@
+pytelegrambotapi>=4.16.0
+flask>=2.0.0
+requests>=2.25.0
+datetime
+sqlite3
+json
+os
+threading
+time
+random
+string
